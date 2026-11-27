@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">AudioBridge</string>
+    <string name="channel_name">Соединение с ПК</string>
+    <string name="status_connecting">Подключение…</string>
+    <string name="status_stopped">Остановлено</string>
+    <string name="disconnect">Отключить</string>
+    <string name="no_streams">Потоки выключены</string>
+    <string name="short_pc_to_phone">Звук ПК</string>
+    <string name="short_mic">Микрофон</string>
+    <string name="short_media">Звук приложений</string>
+    <string name="err_fg">Android не дал включить микрофон или захват в фоне: открой приложение и включи снова (%1$s)</string>
+</resources>

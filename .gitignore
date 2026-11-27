@@ -1,0 +1,13 @@
+# Android
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+*.iml
+# Python
+__pycache__/
+*.pyc
+# Windows-сборка (выкладывается в Releases)
+pc/windows/build/
+pc/windows/dist/
